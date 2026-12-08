@@ -1,9 +1,9 @@
 {
   "addresses": {
-    "ParticipantRegistry": "0x3663085A3B0898F47a36803d536F406Aa6982c46",
-    "DemoUSD": "0xB1A4F0e90221F7a6Bb7C5ab12890BA3565411a9d",
-    "CorridorBook": "0x7fd22cbB119F4e0e389b83e1a0C807390EeD5325",
-    "RemittanceEscrow": "0xC88653D0e05f8897cF4e64C4d9F67b408f7f7a82"
+    "ParticipantRegistry": "0x0442d37EE948bF4467Eec9A42F0b2b7225771c8c",
+    "DemoUSD": "0xf9c01Ef1acffe082BDab632AD3482d56d27A6334",
+    "CorridorBook": "0x2dfF30159743f3D0BdBc72D45E4422cC53198f53",
+    "RemittanceEscrow": "0x13F48B2189B9dFc5498e331C0B2C74df41505040"
   },
   "abi": {
     "ParticipantRegistry": [
@@ -1019,19 +1019,19 @@
     "RemittanceEscrow": "10425209"
   },
   "deploymentTransactions": {
-    "ParticipantRegistry": "0xaedc1c8c33ff62fd471e6ace2bcb282639f302d9576084aae15de0ae0bf50740",
-    "DemoUSD": "0x17231de022eeb36ee9a001e55afdaa1d985e8dd32e8fda7ecb8245915381886e",
-    "CorridorBook": "0xa303c6116b15d1ece6ee95c140feef4ab8bcd6452030b80857e3a714fedf9fb5",
-    "RemittanceEscrow": "0x993c950d37df3c0e9fa27766b1ba57785ee81c88db71df3f3cfa9455e12bbb94"
+    "ParticipantRegistry": "0x7defa32f2bac1e978f48c7b5100fa40c0301023beae9445dc64697a673638c48",
+    "DemoUSD": "0xcf1f67714ce33ab83cc95d5e01d6d381f708f9e33abb8f66ac6056a15f6458c1",
+    "CorridorBook": "0x5b05e1cec82a0c92467baa6755aafbbda6d9c3ac2122bd5a8663b7f09b74d540",
+    "RemittanceEscrow": "0x3370863588f54f736889dd4312dfd365416bc4df188cdac57d2a00b0c830668a"
   },
   "corridorTransactions": {
-    "SG-PH": "0xc6e121ffac826dc8b22add696e0b8cf530b45fb0345e62b19555e2c9a71d01fa",
-    "SG-IN": "0xb8f495e8a203090e0bfb4a4806491d3c16d7e6cf35ace073f3e7ef74c03199d4",
-    "SG-BD": "0x08adb489033a2d158683b9e86ce7c1f72c296a4e92d4e6a96463cec6556e6b19"
+    "SG-PH": "0x961a1216ec5c0a9c60c4a43573cbc97c9e43f9ef17b4c38c1e877c9e07e688a9",
+    "SG-IN": "0x7702150982a44045d8aa340d6275c9e2668b273cb749a812de05c3a456a738d9",
+    "SG-BD": "0x55fae2a9095db38df76cb00f42bbe6b9ea96f9a8e457bc5ac810487289fa5938"
   },
   "chainId": 11155111,
   "complete": true,
   "admin": "0xc63A507a39C37CB4C752BA56408138386D06146f",
-  "startBlock": 12289647,
-  "createdAt": "2026-12-07T15:54:57.714Z"
+  "startBlock": 12297166,
+  "createdAt": "2026-12-08T18:41:07.574Z"
 }
